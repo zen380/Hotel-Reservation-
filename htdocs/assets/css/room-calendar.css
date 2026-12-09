@@ -1,0 +1,43 @@
+* { box-sizing: border-box; }
+:root[data-theme="dark"] {
+    color-scheme: dark;
+    --cal-bg: #242424; --cal-surface: #2c2c2c; --cal-border: #404040;
+    --cal-divider: #333333; --cal-text: #ececec; --cal-text-muted: #b4b4b4;
+}
+.cal-container { padding: 12px 0; min-width: 0; }
+.cal-card, .bk-popover, .cal-tab-btn.active { background: var(--cal-bg); }
+.cal-toolbar { gap: 12px; }
+.cal-nav-group { flex-wrap: wrap; justify-content: center; }
+.cal-period-label { min-width: 0; }
+.cal-btn, .cal-tab-btn { min-height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.cal-card { padding: 12px; }
+.month-grid { grid-template-columns: repeat(7, minmax(0,1fr)); gap: 6px 0; }
+.cal-day-cell { height: 44px; min-width: 0; }
+.capsule { inset: 4px 0; transition: filter .15s; }
+.capsule.range-start { left: 3px; right: 0; border-radius: 10px 0 0 10px; }
+.capsule.range-mid { left: 0; right: 0; border-radius: 0; }
+.capsule.range-end { left: 0; right: 3px; border-radius: 0 10px 10px 0; }
+.capsule.range-single { left: 3px; right: 3px; border-radius: 10px; }
+.capsule:hover { transform: none; z-index: 1; }
+.cal-day-cell.is-today .capsule::after { content: ''; position: absolute; width: 28px; height: 28px; border: 2px solid #fff; border-radius: 50%; pointer-events: none; }
+.cal-day-cell:focus-visible, .t14-status-box:focus-visible, a:focus-visible { outline: 2px solid var(--gold-primary); outline-offset: 2px; z-index: 3; }
+.timeline-14-grid { grid-template-columns: repeat(14, minmax(56px,1fr)); max-width: 100%; padding-bottom: 10px; }
+.timeline-14-grid.week-grid { grid-template-columns: repeat(7, minmax(76px,1fr)); }
+.t14-col { min-width: 0; gap: 4px; }
+.t14-status-box { min-height: 52px; height: auto; padding: 6px 2px; gap: 3px; overflow-wrap: anywhere; }
+.t14-status-box:hover { transform: none; }
+.bk-popover { position: fixed; top: 0; left: 0; transform: none; width: min(300px, calc(100vw - 16px)); max-height: calc(100vh - 16px); overflow: auto; box-shadow: 0 8px 32px #0003; }
+.cal-day-cell.show-popover { z-index: 20; }
+.pop-row { gap: 12px; line-height: 1.5; }
+.pop-row strong { text-align: right; overflow-wrap: anywhere; }
+.pop-link { display: inline-flex; align-items: center; min-height: 44px; }
+.cal-legend { gap: 10px 14px; line-height: 1.5; }
+@media (max-width: 480px) {
+    .cal-toolbar { justify-content: center; }
+    .cal-card { padding: 8px; }
+    .cal-tab-btn { padding-inline: 12px; }
+    .cal-nav-group { gap: 6px; }
+    .cal-btn { padding: 8px 10px; }
+    .cal-header-cell { font-size: 10px; }
+    .cal-legend { justify-content: flex-start; font-size: 11px; }
+}

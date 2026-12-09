@@ -1,0 +1,113 @@
+/* Guest dashboard only. Keep account pages and admin styling independent. */
+.guest-hub {
+    --hub-action: #4d326d;
+    --hub-action-soft: #f2eef6;
+}
+[data-theme="dark"] .guest-hub {
+    --hub-action: #d6c4eb;
+    --hub-action-soft: #30293d;
+}
+.guest-hub .guest-stay {
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px;
+    gap: 28px;
+    margin-bottom: 20px;
+    box-shadow: none;
+}
+.guest-hub .guest-stay h2 { font-size: 26px; }
+.guest-hub .guest-stay .guest-eyebrow {
+    color: var(--text-muted) !important;
+    text-transform: none;
+    font-size: 13px !important;
+    margin: 0 0 8px;
+}
+.guest-hub .guest-stay.guest-stay-empty { grid-template-columns: minmax(0, 1fr) auto; }
+.guest-hub .guest-next-visit { display: flex; align-items: center; gap: 20px; }
+.guest-hub .guest-next-visit > div { min-width: 0; }
+.guest-hub .guest-next-visit-icon {
+    display: grid;
+    place-items: center;
+    flex: 0 0 52px;
+    height: 52px;
+    color: var(--hub-action);
+    background: var(--hub-action-soft);
+    border-radius: 14px;
+}
+.guest-hub .guest-stay-empty h2 { font-size: 24px; margin: 0 0 8px; }
+.guest-hub .guest-next-visit-note { color: var(--text-muted); font-size: 14px; line-height: 1.6; margin: 0; }
+.guest-hub .guest-stay-empty .guest-stay-side { padding: 0; border: 0; }
+.guest-hub .guest-next-visit-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    min-height: 46px;
+    border-radius: 8px;
+    font-size: 14px;
+    white-space: nowrap;
+}
+.guest-hub .guest-quick-actions {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    margin: 0 0 36px;
+}
+.guest-hub .guest-quick-actions > a {
+    display: grid;
+    grid-template-columns: 40px minmax(0, 1fr) 14px;
+    align-items: center;
+    gap: 12px;
+    min-height: 112px;
+    padding: 20px 18px;
+    background: var(--card-bg);
+    border: 0;
+    text-decoration: none;
+    transition: background-color 150ms ease;
+}
+.guest-hub .guest-quick-actions > a:hover { background: var(--surface-muted); }
+.guest-hub .guest-quick-actions > a:focus-visible,
+.guest-hub .guest-next-visit-button:focus-visible {
+    outline: 2px solid var(--hub-action) !important;
+    outline-offset: -4px;
+}
+.guest-hub .guest-quick-actions .guest-action-icon {
+    display: grid;
+    place-items: center;
+    width: 40px;
+    height: 40px;
+    margin: 0;
+    border-radius: 10px;
+    color: var(--hub-action);
+    background: var(--hub-action-soft);
+}
+.guest-hub .guest-quick-actions .guest-action-copy { display: block; min-width: 0; margin: 0; }
+.guest-hub .guest-action-copy strong { display: block; color: var(--text-primary); font-size: 14px; font-weight: 600; line-height: 1.45; }
+.guest-hub .guest-action-copy > span { display: block; margin: 5px 0 0; color: var(--text-muted); font-size: 12px; line-height: 1.5; }
+.guest-hub .guest-action-arrow { width: 14px; color: var(--text-muted); }
+@media (max-width: 1100px) {
+    .guest-hub .guest-quick-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .guest-hub .guest-quick-actions > a { min-height: 100px; padding: 20px; }
+}
+@media (max-width: 700px) {
+    .guest-hub .guest-stay { padding: 22px; gap: 22px; }
+    .guest-hub .guest-stay.guest-stay-empty { grid-template-columns: 1fr; gap: 20px; }
+    .guest-hub .guest-next-visit { gap: 16px; align-items: flex-start; }
+    .guest-hub .guest-next-visit-icon { flex-basis: 44px; height: 44px; border-radius: 12px; }
+    .guest-hub .guest-stay-empty h2 { font-size: 22px; }
+    .guest-hub .guest-stay-empty .guest-stay-side { padding-left: 60px; }
+    .guest-hub .guest-next-visit-button { width: 100%; }
+}
+@media (max-width: 540px) {
+    .guest-hub .guest-quick-actions { grid-template-columns: minmax(0, 1fr); }
+    .guest-hub .guest-quick-actions > a { min-height: 88px; padding: 18px 20px; gap: 16px; }
+    .guest-hub .guest-stay h2 { font-size: 22px; }
+    .guest-hub .guest-stay-empty .guest-stay-side { padding: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .guest-hub .guest-quick-actions > a { transition: none; }
+}

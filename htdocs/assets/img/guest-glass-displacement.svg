@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" preserveAspectRatio="none">
+<!-- Neutral centre with red/green edge displacement channels. Local vector replacement for the corrupted supplied PNG. -->
+<defs>
+<linearGradient id="g12" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,12,128)"/>
+<stop offset="4%" stop-color="rgb(224,12,128)"/>
+<stop offset="8%" stop-color="rgb(174,12,128)"/>
+<stop offset="12%" stop-color="rgb(128,12,128)"/>
+<stop offset="88%" stop-color="rgb(128,12,128)"/>
+<stop offset="92%" stop-color="rgb(82,12,128)"/>
+<stop offset="96%" stop-color="rgb(32,12,128)"/>
+<stop offset="100%" stop-color="rgb(0,12,128)"/>
+</linearGradient>
+<linearGradient id="g34" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,34,128)"/>
+<stop offset="4%" stop-color="rgb(224,34,128)"/>
+<stop offset="8%" stop-color="rgb(174,34,128)"/>
+<stop offset="12%" stop-color="rgb(128,34,128)"/>
+<stop offset="88%" stop-color="rgb(128,34,128)"/>
+<stop offset="92%" stop-color="rgb(82,34,128)"/>
+<stop offset="96%" stop-color="rgb(32,34,128)"/>
+<stop offset="100%" stop-color="rgb(0,34,128)"/>
+</linearGradient>
+<linearGradient id="g54" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,54,128)"/>
+<stop offset="4%" stop-color="rgb(224,54,128)"/>
+<stop offset="8%" stop-color="rgb(174,54,128)"/>
+<stop offset="12%" stop-color="rgb(128,54,128)"/>
+<stop offset="88%" stop-color="rgb(128,54,128)"/>
+<stop offset="92%" stop-color="rgb(82,54,128)"/>
+<stop offset="96%" stop-color="rgb(32,54,128)"/>
+<stop offset="100%" stop-color="rgb(0,54,128)"/>
+</linearGradient>
+<linearGradient id="g73" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,73,128)"/>
+<stop offset="4%" stop-color="rgb(224,73,128)"/>
+<stop offset="8%" stop-color="rgb(174,73,128)"/>
+<stop offset="12%" stop-color="rgb(128,73,128)"/>
+<stop offset="88%" stop-color="rgb(128,73,128)"/>
+<stop offset="92%" stop-color="rgb(82,73,128)"/>
+<stop offset="96%" stop-color="rgb(32,73,128)"/>
+<stop offset="100%" stop-color="rgb(0,73,128)"/>
+</linearGradient>
+<linearGradient id="g91" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,91,128)"/>
+<stop offset="4%" stop-color="rgb(224,91,128)"/>
+<stop offset="8%" stop-color="rgb(174,91,128)"/>
+<stop offset="12%" stop-color="rgb(128,91,128)"/>
+<stop offset="88%" stop-color="rgb(128,91,128)"/>
+<stop offset="92%" stop-color="rgb(82,91,128)"/>
+<stop offset="96%" stop-color="rgb(32,91,128)"/>
+<stop offset="100%" stop-color="rgb(0,91,128)"/>
+</linearGradient>
+<linearGradient id="g106" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,106,128)"/>
+<stop offset="4%" stop-color="rgb(224,106,128)"/>
+<stop offset="8%" stop-color="rgb(174,106,128)"/>
+<stop offset="12%" stop-color="rgb(128,106,128)"/>
+<stop offset="88%" stop-color="rgb(128,106,128)"/>
+<stop offset="92%" stop-color="rgb(82,106,128)"/>
+<stop offset="96%" stop-color="rgb(32,106,128)"/>
+<stop offset="100%" stop-color="rgb(0,106,128)"/>
+</linearGradient>
+<linearGradient id="g119" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,119,128)"/>
+<stop offset="4%" stop-color="rgb(224,119,128)"/>
+<stop offset="8%" stop-color="rgb(174,119,128)"/>
+<stop offset="12%" stop-color="rgb(128,119,128)"/>
+<stop offset="88%" stop-color="rgb(128,119,128)"/>
+<stop offset="92%" stop-color="rgb(82,119,128)"/>
+<stop offset="96%" stop-color="rgb(32,119,128)"/>
+<stop offset="100%" stop-color="rgb(0,119,128)"/>
+</linearGradient>
+<linearGradient id="g127" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,127,128)"/>
+<stop offset="4%" stop-color="rgb(224,127,128)"/>
+<stop offset="8%" stop-color="rgb(174,127,128)"/>
+<stop offset="12%" stop-color="rgb(128,127,128)"/>
+<stop offset="88%" stop-color="rgb(128,127,128)"/>
+<stop offset="92%" stop-color="rgb(82,127,128)"/>
+<stop offset="96%" stop-color="rgb(32,127,128)"/>
+<stop offset="100%" stop-color="rgb(0,127,128)"/>
+</linearGradient>
+<linearGradient id="g128" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,128,128)"/>
+<stop offset="4%" stop-color="rgb(224,128,128)"/>
+<stop offset="8%" stop-color="rgb(174,128,128)"/>
+<stop offset="12%" stop-color="rgb(128,128,128)"/>
+<stop offset="88%" stop-color="rgb(128,128,128)"/>
+<stop offset="92%" stop-color="rgb(82,128,128)"/>
+<stop offset="96%" stop-color="rgb(32,128,128)"/>
+<stop offset="100%" stop-color="rgb(0,128,128)"/>
+</linearGradient>
+<linearGradient id="g129" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,129,128)"/>
+<stop offset="4%" stop-color="rgb(224,129,128)"/>
+<stop offset="8%" stop-color="rgb(174,129,128)"/>
+<stop offset="12%" stop-color="rgb(128,129,128)"/>
+<stop offset="88%" stop-color="rgb(128,129,128)"/>
+<stop offset="92%" stop-color="rgb(82,129,128)"/>
+<stop offset="96%" stop-color="rgb(32,129,128)"/>
+<stop offset="100%" stop-color="rgb(0,129,128)"/>
+</linearGradient>
+<linearGradient id="g137" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,137,128)"/>
+<stop offset="4%" stop-color="rgb(224,137,128)"/>
+<stop offset="8%" stop-color="rgb(174,137,128)"/>
+<stop offset="12%" stop-color="rgb(128,137,128)"/>
+<stop offset="88%" stop-color="rgb(128,137,128)"/>
+<stop offset="92%" stop-color="rgb(82,137,128)"/>
+<stop offset="96%" stop-color="rgb(32,137,128)"/>
+<stop offset="100%" stop-color="rgb(0,137,128)"/>
+</linearGradient>
+<linearGradient id="g150" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,150,128)"/>
+<stop offset="4%" stop-color="rgb(224,150,128)"/>
+<stop offset="8%" stop-color="rgb(174,150,128)"/>
+<stop offset="12%" stop-color="rgb(128,150,128)"/>
+<stop offset="88%" stop-color="rgb(128,150,128)"/>
+<stop offset="92%" stop-color="rgb(82,150,128)"/>
+<stop offset="96%" stop-color="rgb(32,150,128)"/>
+<stop offset="100%" stop-color="rgb(0,150,128)"/>
+</linearGradient>
+<linearGradient id="g165" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,165,128)"/>
+<stop offset="4%" stop-color="rgb(224,165,128)"/>
+<stop offset="8%" stop-color="rgb(174,165,128)"/>
+<stop offset="12%" stop-color="rgb(128,165,128)"/>
+<stop offset="88%" stop-color="rgb(128,165,128)"/>
+<stop offset="92%" stop-color="rgb(82,165,128)"/>
+<stop offset="96%" stop-color="rgb(32,165,128)"/>
+<stop offset="100%" stop-color="rgb(0,165,128)"/>
+</linearGradient>
+<linearGradient id="g182" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,182,128)"/>
+<stop offset="4%" stop-color="rgb(224,182,128)"/>
+<stop offset="8%" stop-color="rgb(174,182,128)"/>
+<stop offset="12%" stop-color="rgb(128,182,128)"/>
+<stop offset="88%" stop-color="rgb(128,182,128)"/>
+<stop offset="92%" stop-color="rgb(82,182,128)"/>
+<stop offset="96%" stop-color="rgb(32,182,128)"/>
+<stop offset="100%" stop-color="rgb(0,182,128)"/>
+</linearGradient>
+<linearGradient id="g201" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,201,128)"/>
+<stop offset="4%" stop-color="rgb(224,201,128)"/>
+<stop offset="8%" stop-color="rgb(174,201,128)"/>
+<stop offset="12%" stop-color="rgb(128,201,128)"/>
+<stop offset="88%" stop-color="rgb(128,201,128)"/>
+<stop offset="92%" stop-color="rgb(82,201,128)"/>
+<stop offset="96%" stop-color="rgb(32,201,128)"/>
+<stop offset="100%" stop-color="rgb(0,201,128)"/>
+</linearGradient>
+<linearGradient id="g222" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,222,128)"/>
+<stop offset="4%" stop-color="rgb(224,222,128)"/>
+<stop offset="8%" stop-color="rgb(174,222,128)"/>
+<stop offset="12%" stop-color="rgb(128,222,128)"/>
+<stop offset="88%" stop-color="rgb(128,222,128)"/>
+<stop offset="92%" stop-color="rgb(82,222,128)"/>
+<stop offset="96%" stop-color="rgb(32,222,128)"/>
+<stop offset="100%" stop-color="rgb(0,222,128)"/>
+</linearGradient>
+<linearGradient id="g244" x1="0" y1="0" x2="1" y2="0">
+<stop offset="0%" stop-color="rgb(255,244,128)"/>
+<stop offset="4%" stop-color="rgb(224,244,128)"/>
+<stop offset="8%" stop-color="rgb(174,244,128)"/>
+<stop offset="12%" stop-color="rgb(128,244,128)"/>
+<stop offset="88%" stop-color="rgb(128,244,128)"/>
+<stop offset="92%" stop-color="rgb(82,244,128)"/>
+<stop offset="96%" stop-color="rgb(32,244,128)"/>
+<stop offset="100%" stop-color="rgb(0,244,128)"/>
+</linearGradient>
+</defs>
+<rect x="0" y="0" width="256" height="4" fill="url(#g244)"/>
+<rect x="0" y="4" width="256" height="4" fill="url(#g222)"/>
+<rect x="0" y="8" width="256" height="4" fill="url(#g201)"/>
+<rect x="0" y="12" width="256" height="4" fill="url(#g182)"/>
+<rect x="0" y="16" width="256" height="4" fill="url(#g165)"/>
+<rect x="0" y="20" width="256" height="4" fill="url(#g150)"/>
+<rect x="0" y="24" width="256" height="4" fill="url(#g137)"/>
+<rect x="0" y="28" width="256" height="4" fill="url(#g129)"/>
+<rect x="0" y="32" width="256" height="192" fill="url(#g128)"/>
+<rect x="0" y="224" width="256" height="4" fill="url(#g127)"/>
+<rect x="0" y="228" width="256" height="4" fill="url(#g119)"/>
+<rect x="0" y="232" width="256" height="4" fill="url(#g106)"/>
+<rect x="0" y="236" width="256" height="4" fill="url(#g91)"/>
+<rect x="0" y="240" width="256" height="4" fill="url(#g73)"/>
+<rect x="0" y="244" width="256" height="4" fill="url(#g54)"/>
+<rect x="0" y="248" width="256" height="4" fill="url(#g34)"/>
+<rect x="0" y="252" width="256" height="4" fill="url(#g12)"/>
+</svg>

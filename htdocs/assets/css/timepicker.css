@@ -1,0 +1,200 @@
+/* RESERVA Luxury Custom Wheel Time Picker */
+.custom-timepicker-wrap {
+    position: relative;
+    width: 100%;
+}
+
+.custom-time-input {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 14px;
+    background: var(--gsc-card, #FFFFFF);
+    border: 1.5px solid var(--gsc-border, #E2E8F0);
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--gsc-text, #1E293B);
+    transition: all 0.2s ease;
+    user-select: none;
+}
+
+.custom-time-input:hover {
+    border-color: var(--gsc-gold, #C5A059);
+    background: var(--gsc-bg, #F8FAFC);
+}
+
+.custom-time-input svg {
+    flex-shrink: 0;
+    color: var(--gsc-text-muted, #64748B);
+}
+
+/* Modal Overlay & Card */
+.rtp-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(3px);
+    z-index: 99998;
+    display: none;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.rtp-overlay.show {
+    display: block;
+    opacity: 1;
+}
+
+.rtp-modal {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -45%) scale(0.95);
+    width: 230px;
+    background: var(--gsc-card, #FFFFFF);
+    border: 1px solid var(--gsc-border, #E2E8F0);
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+    padding: 20px 16px 16px;
+    box-sizing: border-box;
+    z-index: 99999;
+    display: none;
+    opacity: 0;
+    transition: transform 0.2s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.2s ease;
+    user-select: none;
+}
+
+.rtp-modal.show {
+    display: block;
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.rtp-header {
+    font-size: 14px;
+    font-weight: 700;
+    text-align: center;
+    color: var(--gsc-text, #1E293B);
+    margin-bottom: 16px;
+}
+
+.rtp-picker-body {
+    position: relative;
+    height: 160px;
+    margin-bottom: 16px;
+    overflow: hidden;
+}
+
+/* Center Highlight Selection Box */
+.rtp-selection-box {
+    position: absolute;
+    top: 50%;
+    left: 0;
+    right: 0;
+    height: 38px;
+    transform: translateY(-50%);
+    border: 1.5px solid var(--gsc-border, #E2E8F0);
+    border-radius: 12px;
+    background: rgba(197, 160, 89, 0.06);
+    pointer-events: none;
+    z-index: 1;
+}
+
+/* Columns Wrapper */
+.rtp-columns-wrap {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    position: relative;
+    z-index: 2;
+}
+
+.rtp-col {
+    flex: 1;
+    height: 100%;
+    overflow-y: scroll;
+    scroll-snap-type: y mandatory;
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+    text-align: center;
+    padding: 61px 0; /* Align top/bottom items */
+    box-sizing: border-box;
+}
+
+.rtp-col::-webkit-scrollbar {
+    display: none;
+}
+
+.rtp-colon {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--gsc-text, #1E293B);
+    padding: 0 2px;
+}
+
+.rtp-item {
+    height: 38px;
+    line-height: 38px;
+    scroll-snap-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--gsc-text-muted, #94A3B8);
+    opacity: 0.4;
+    transition: opacity 0.15s ease, font-size 0.15s ease, color 0.15s ease;
+    cursor: pointer;
+}
+
+.rtp-item.selected {
+    opacity: 1;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--gsc-text, #1E293B);
+}
+
+/* Footer Action Buttons */
+.rtp-footer {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
+    padding-top: 8px;
+}
+
+.rtp-btn {
+    padding: 8px 16px;
+    border-radius: 10px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    border: none;
+    transition: all 0.15s ease;
+}
+
+.rtp-btn-cancel {
+    background: transparent;
+    color: var(--gsc-text-muted, #64748B);
+}
+
+.rtp-btn-cancel:hover {
+    color: var(--gsc-text, #1E293B);
+    background: var(--gsc-bg, #F1F5F9);
+}
+
+.rtp-btn-save {
+    background: var(--gsc-card, #FFFFFF);
+    color: var(--gsc-text, #1E293B);
+    border: 1.5px solid var(--gsc-border, #E2E8F0);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.rtp-btn-save:hover {
+    background: var(--gsc-purple, #1B0A3C);
+    color: #FFFFFF;
+    border-color: var(--gsc-purple, #1B0A3C);
+}

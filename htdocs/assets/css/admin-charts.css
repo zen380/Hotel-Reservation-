@@ -1,0 +1,79 @@
+/* Chart presentation only. Colors track the existing admin theme preference. */
+.admin-chart-page {
+    --rc-surface:#ffffff; --rc-ink:#252b36; --rc-muted:#6c7687; --rc-line:#e8ecf3;
+    --rc-grid:#edf0f5; --rc-blue:#4b83e8; --rc-teal:#43aa98; --rc-rose:#d95684;
+    --rc-violet:#9272c5; --rc-gold:#967126; --rc-neutral:#a5adba; --rc-soft:#eef2f8;
+}
+[data-theme=dark] .admin-chart-page {
+    --rc-surface:#202630; --rc-ink:#edf1f8; --rc-muted:#aab5c6; --rc-line:#354050;
+    --rc-grid:#323c4b; --rc-blue:#85b1ff; --rc-teal:#68cdbb; --rc-rose:#ec87aa;
+    --rc-violet:#b8a1e7; --rc-gold:#d9bc78; --rc-neutral:#98a5b8; --rc-soft:#303a48;
+}
+.admin-chart-page [hidden] { display:none !important; }
+.admin-chart-page .reserva-chart-card { background:var(--rc-surface); border:1px solid var(--rc-line); border-radius:16px; box-shadow:0 2px 5px #172b4d04; padding:24px; min-width:0; container-type:inline-size; }
+.admin-chart-page .reserva-chart-card .card-header-bar { gap:12px; margin-bottom:16px; flex-wrap:wrap; }
+.admin-chart-page .reserva-chart-card .card-title,
+.admin-chart-page .reserva-chart-card .card-heading { color:var(--rc-ink); font:600 16px/1.45 var(--font-body); }
+.admin-chart-page .reserva-chart-card .card-title svg,
+.admin-chart-page .reserva-chart-card .card-heading svg { stroke:var(--rc-blue); }
+.admin-chart-page .reserva-chart-card .card-subtitle { color:var(--rc-muted); font-size:12px; }
+.admin-chart-page .rc-plot { position:relative; min-width:0; width:100%; isolation:isolate; }
+.admin-chart-page .rc-plot canvas { max-width:100%; outline-offset:4px; }
+.admin-chart-page .rc-screen-reader { position:absolute; width:1px; height:1px; clip-path:inset(50%); overflow:hidden; white-space:nowrap; }
+.admin-chart-page .rc-float-tooltip { position:absolute; z-index:5; pointer-events:none; width:max-content; max-width:min(270px,calc(100% - 8px)); padding:12px 14px; border:1px solid var(--rc-line); border-radius:9px; background:var(--rc-surface); color:var(--rc-ink); box-shadow:0 8px 24px #10213d16; text-align:left; overflow-wrap:anywhere; }
+.admin-chart-page .rc-tip-title { color:var(--rc-muted); font-size:12px; margin-bottom:8px; }
+.admin-chart-page .rc-tip-body { border-left:3px solid var(--rc-teal); padding-left:10px; display:grid; gap:5px; }
+.admin-chart-page .rc-tip-main { font:600 17px/1.4 var(--font-body); color:var(--rc-ink); }
+.admin-chart-page .rc-tip-detail { font-size:12px; color:var(--rc-muted); line-height:1.5; }
+.admin-chart-page .rc-data { margin-top:12px; font-size:12px; color:var(--rc-muted); }
+.admin-chart-page .rc-data summary { display:list-item; cursor:pointer; width:fit-content; min-height:44px; padding-block:12px; }
+.admin-chart-page .rc-data-scroll { max-height:280px; overflow:auto; max-width:100%; }
+.admin-chart-page .rc-data table { width:100%; border-collapse:collapse; font-size:12px; color:var(--rc-ink); }
+.admin-chart-page .rc-data th,.admin-chart-page .rc-data td { padding:10px 8px; border-bottom:1px solid var(--rc-line); text-align:left; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.admin-chart-page .rc-data th { color:var(--rc-muted); font-weight:500; }
+.admin-chart-page .rc-empty-state { position:absolute; inset:0; display:grid; place-items:center; text-align:center; font-size:14px; padding:24px; color:var(--rc-muted); }
+.admin-chart-page .rc-is-empty { height:160px !important; }
+.admin-chart-page .rc-donut-layout { display:grid; grid-template-columns:minmax(0,1fr); gap:8px; align-items:center; min-width:0; }
+.admin-chart-page .rc-donut-plot { width:180px !important; height:190px !important; margin:auto; }
+.admin-chart-page .rc-donut-legend { min-width:0; }
+.admin-chart-page .rc-legend-row { border:0; border-bottom:1px solid var(--rc-grid); border-radius:0; background:transparent; color:var(--rc-ink); display:grid; grid-template-columns:minmax(0,1fr) auto auto; gap:12px; align-items:center; min-height:48px; width:100%; padding:10px 0; font:400 12px/1.5 var(--font-body); text-align:left; cursor:pointer; }
+.admin-chart-page .rc-legend-row:last-child { border-bottom:0; }
+.admin-chart-page .rc-legend-row[aria-pressed=true] { font-weight:600; }
+.admin-chart-page .rc-legend-name { display:flex; align-items:center; gap:9px; min-width:0; overflow-wrap:anywhere; }
+.admin-chart-page .rc-legend-swatch { flex:none; width:4px; height:16px; border-radius:3px; background:var(--rc-blue); }
+.admin-chart-page .rc-legend-swatch[data-color=teal] { background:var(--rc-teal); }
+.admin-chart-page .rc-legend-swatch[data-color=rose] { background:var(--rc-rose); }
+.admin-chart-page .rc-legend-swatch[data-color=violet] { background:var(--rc-violet); }
+.admin-chart-page .rc-legend-swatch[data-color=gold] { background:var(--rc-gold); }
+.admin-chart-page .rc-legend-swatch[data-color=neutral] { background:var(--rc-neutral); }
+.admin-chart-page .rc-legend-count { color:var(--rc-muted); font-size:12px; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.admin-chart-page .rc-legend-percent { font-variant-numeric:tabular-nums; }
+.admin-chart-page .rc-donut-empty { padding:16px; font-size:14px; color:var(--rc-muted); }
+.admin-chart-page .rc-average-key { display:flex; align-items:center; gap:8px; font-size:12px; color:var(--rc-muted); padding:12px 0 0; }
+.admin-chart-page .rc-average-line { width:20px; border-top:2px dashed var(--rc-gold); }
+.admin-chart-page .rc-revenue-context { display:flex; flex-wrap:wrap; gap:8px 14px; font-size:12px; color:var(--rc-muted); padding-bottom:12px; border-bottom:1px solid var(--rc-line); }
+.admin-chart-page .rc-revenue-card { scroll-margin-top:96px; }
+.admin-chart-page .rc-period-filter { display:flex; flex-wrap:wrap; gap:3px; max-width:100%; padding:3px; border:1px solid var(--rc-line); border-radius:9px; background:var(--rc-soft); }
+.admin-chart-page .rc-period-filter a { display:flex; align-items:center; justify-content:center; min-height:44px; padding:8px 10px; border-radius:6px; color:var(--rc-muted); font-size:12px; line-height:1.4; text-decoration:none; white-space:nowrap; }
+.admin-chart-page .rc-period-filter a:hover { color:var(--rc-ink); }
+.admin-chart-page .rc-period-filter a[aria-current=true] { background:var(--rc-surface); color:var(--rc-ink); font-weight:600; box-shadow:0 1px 5px #14223912; }
+.admin-chart-page .rc-period-filter a:focus-visible { outline:2px solid var(--rc-blue); outline-offset:2px; }
+.admin-chart-page .chart-grid-main.rc-analytics-graphs { grid-template-columns:repeat(2,minmax(0,1fr)); gap:24px; }
+.admin-chart-page .rc-analytics-graphs > .rc-revenue-card { grid-column:1/-1; }
+.admin-chart-page .reserva-chart-card .scale-toggle-group { background:var(--rc-soft); padding:3px; border:1px solid var(--rc-line); border-radius:9px; display:flex; flex-wrap:wrap; gap:3px; }
+.admin-chart-page .reserva-chart-card .btn-scale-toggle { min-height:44px; padding:8px 12px; color:var(--rc-muted); border:0; border-radius:6px; background:transparent; font-size:12px; }
+.admin-chart-page .reserva-chart-card .btn-scale-toggle.active { background:var(--rc-surface); color:var(--rc-ink); box-shadow:0 1px 5px #14223912; }
+@container(min-width:460px) { .admin-chart-page .rc-donut-layout { grid-template-columns:180px minmax(0,1fr); gap:20px; } }
+@media(max-width:900px) { .admin-chart-page .chart-grid-main.rc-analytics-graphs { grid-template-columns:minmax(0,1fr); } }
+@media(max-width:600px) {
+    .admin-chart-page .reserva-chart-card { padding:20px 14px; }
+    .admin-chart-page .rc-donut-layout { grid-template-columns:minmax(0,1fr); gap:8px; }
+    .admin-chart-page .rc-donut-plot { margin:auto; }
+    .admin-chart-page .rc-legend-row { gap:10px; }
+    .admin-chart-page .rc-float-tooltip { max-width:calc(100% - 8px); padding:10px; }
+    .admin-chart-page .rc-tip-main { font-size:16px; }
+    .admin-chart-page .rc-plot:not(.rc-donut-plot):not(.rc-is-empty) { height:260px !important; }
+    .admin-chart-page .reserva-chart-card .card-header-bar > div { min-width:0; max-width:100%; flex-wrap:wrap; }
+}
+@media(pointer:coarse) { .admin-chart-page .rc-data summary,.admin-chart-page .btn-scale-toggle,.admin-chart-page .rc-legend-row { min-height:44px !important; } }
+@media(prefers-reduced-motion:reduce) { .admin-chart-page .reserva-chart-card * { transition:none !important; } }

@@ -1,0 +1,21 @@
+.dv-page { max-width: 1180px; }
+.dv-page h1 { margin-top: 20px; font-size: 28px; }
+.dv-page h2 { font-size: 20px; margin-bottom: 16px; }
+.dv-page p { line-height: 1.65; overflow-wrap: anywhere; }
+.dv-section { padding: 24px 0; border-top: 1px solid var(--border-color, #d9dce3); margin-top: 24px; }
+.dv-facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px 32px; }
+.dv-facts dt { font-size: 14px; margin-bottom: 6px; }
+.dv-facts dd { font-weight: 600; margin: 0; overflow-wrap: anywhere; }
+.dv-form { max-width: 760px; display: grid; gap: 12px; }
+.dv-form textarea { width: 100%; padding: 12px; font: inherit; color: var(--text-primary, #252235); background: var(--card-bg, white); border: 1px solid var(--border-color, #aaa); border-radius: 6px; }
+.dv-form textarea:focus-visible, .dv-page a:focus-visible, .dv-page button:focus-visible { outline: 2px solid #785398; outline-offset: 3px; }
+.dv-check { display: flex; align-items: flex-start; gap: 12px; padding: 10px 0; line-height: 1.6; cursor: pointer; }
+.dv-check input { flex-shrink: 0; width: 20px; height: 20px; margin-top: 3px; }
+.dv-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.dv-page .btn { min-height: 44px; white-space: normal; text-align: center; }
+.dv-notice { border-left: 3px solid #946600; padding: 12px; }
+@media (max-width: 640px) {
+    .dv-facts { grid-template-columns: 1fr; }
+    .dv-actions { flex-direction: column; }
+    .dv-page .btn { width: 100%; justify-content: center; }
+}

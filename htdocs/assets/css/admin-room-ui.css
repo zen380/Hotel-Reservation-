@@ -1,0 +1,64 @@
+/* Room forms and amenities only. Shared admin and guest styles stay unchanged. */
+:is(#addRoomModal, #editRoomModal) {
+    font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+:is(#addRoomModal, #editRoomModal) :is(button, input, select, textarea) { font-family: inherit; }
+:is(#addRoomModal, #editRoomModal) .modal-box-standard { max-height: min(92dvh, 900px); border-radius: 20px; }
+#editRoomModal .modal-box-standard { max-width: 800px; }
+:is(#addRoomModal, #editRoomModal) :is(.btn-modal-cancel, .btn-modal-submit) { font: 600 14px/1.2 Inter, sans-serif; min-height: 44px; height: auto; padding: 12px 20px; }
+:is(#addRoomModal, #editRoomModal) .modal-close-standard { width: 44px; height: 44px; flex-shrink: 0; }
+:is(#addRoomModal, #editRoomModal) .modal-body-scroll { min-height: 0; overscroll-behavior: contain; }
+:is(#addRoomModal, #editRoomModal) .modal-header-standard,
+:is(#addRoomModal, #editRoomModal) .modal-footer-sticky { flex-shrink: 0; }
+:is(#addRoomModal, #editRoomModal) .form-input-std { min-height: 44px; }
+:is(#addRoomModal, #editRoomModal) .form-grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+:is(#addRoomModal, #editRoomModal) .form-group-std { min-width: 0; }
+:is(#addRoomModal, #editRoomModal) :is(.form-input-std, .form-textarea-std) { width: 100%; }
+:is(#addRoomModal, #editRoomModal) .form-textarea-std { box-sizing: border-box; min-height: 100px; resize: vertical; }
+:is(#addRoomModal, #editRoomModal) .amenity-chip-pill { min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center; padding: 10px 14px; }
+:is(#addRoomModal, #editRoomModal) .amenity-chip-label { position: relative; }
+:is(#addRoomModal, #editRoomModal) .amenity-chip-label input { display: block; position: absolute; width: 1px; height: 1px; opacity: 0; }
+:is(#addRoomModal, #editRoomModal) .amenity-chip-label input:focus-visible + .amenity-chip-pill { outline: 2px solid var(--rm-purple); outline-offset: 3px; }
+:is(#addRoomModal, #editRoomModal) .dropzone-box:focus-visible,
+:is(#addRoomModal, #editRoomModal) button:focus-visible { outline: 2px solid var(--rm-purple); outline-offset: 2px; }
+.room-editor-tabs { display: flex; padding: 8px 28px 0; gap: 20px; border-bottom: 1px solid var(--rm-border); flex-shrink: 0; }
+.room-editor-tab { background: none; border: 0; border-bottom: 3px solid transparent; min-height: 48px; padding: 10px 4px; font-size: 14px; font-weight: 600; color: var(--rm-text-secondary); cursor: pointer; }
+.room-editor-tab[aria-selected="true"] { color: var(--rm-purple); border-bottom-color: var(--rm-purple); }
+#editRoomModal [role="tabpanel"][hidden] { display: none; }
+#editRoomModal [role="tabpanel"] { min-width: 0; }
+#editRoomModal .room-detail-section + .room-detail-section { margin-top: 24px; }
+#editRoomModal .form-section-title { text-transform: none; letter-spacing: 0; font-size: 15px; color: var(--rm-text-primary); }
+.room-editor-help { color: var(--rm-text-secondary); font-size: 12px; line-height: 1.6; margin: 0 0 16px; }
+.room-photo-heading { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+#editRoomModal .photo-gallery-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+#editRoomModal .photo-gallery-card { aspect-ratio: auto; border: 1px solid var(--rm-border); background: var(--rm-surface); }
+#editRoomModal .photo-gallery-card.is-front { border: 2px solid var(--rm-purple); border-color: var(--rm-purple) !important; box-shadow: none !important; }
+#editRoomModal .photo-gallery-card:hover { transform: none; }
+#editRoomModal .photo-gallery-card img { display: block; width: 100%; height: auto; aspect-ratio: 4/3; object-fit: cover; }
+#editRoomModal .photo-card-actions { position: static; background: var(--rm-surface); padding: 6px; display: flex; align-items: center; justify-content: space-between; gap: 4px; }
+#editRoomModal .btn-set-front { color: var(--rm-text-primary); background: var(--rm-surface-subtle); font-size: 12px; min-height: 44px; padding: 8px; white-space: normal; }
+#editRoomModal .btn-delete-card-photo { width: 44px; height: 44px; flex-shrink: 0; }
+#editRoomModal .badge-front-photo { background: var(--rm-purple); font-size: 11px; }
+#editRoomModal .room-cover-label { font-size: 12px; font-weight: 600; color: var(--rm-purple); padding: 8px; }
+.amenities-page .amenities-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+.amenities-page .amenities-create { display: inline-flex; align-items: center; justify-content: center; gap: 8px; flex-shrink: 0; min-height: 44px; padding: 12px 18px; font: 600 14px/1.2 Inter, sans-serif; border-radius: 10px; }
+.amenities-page .ao-toolbar-filters { display: grid; grid-template-columns: minmax(180px, 1.5fr) repeat(4, minmax(0, 1fr)); width: 100%; }
+.amenities-page :is(.ao-search, .ao-select) { min-width: 0; width: 100%; box-sizing: border-box; min-height: 44px; }
+@media (max-width: 1100px) { .amenities-page .ao-toolbar-filters { grid-template-columns: repeat(2, minmax(0,1fr)); } .amenities-page .ao-search { grid-column: 1/-1; } }
+@media (max-width: 600px) {
+    :is(#addRoomModal, #editRoomModal) { padding: 10px; }
+    :is(#addRoomModal, #editRoomModal) .modal-box-standard { max-height: calc(100dvh - 20px); border-radius: 18px; }
+    :is(#addRoomModal, #editRoomModal) :is(.modal-header-standard, .modal-body-scroll) { padding: 16px; }
+    :is(#addRoomModal, #editRoomModal) .modal-footer-sticky { padding: 12px 16px max(12px, env(safe-area-inset-bottom)); gap: 10px; }
+    :is(#addRoomModal, #editRoomModal) .modal-footer-sticky > button { flex: 1; }
+    :is(#addRoomModal, #editRoomModal) .form-grid-2 { grid-template-columns: minmax(0,1fr); }
+    :is(#addRoomModal, #editRoomModal) .form-grid-2 > .form-group-std { grid-column: 1 !important; }
+    :is(#addRoomModal, #editRoomModal) :is(.form-input-std, .form-textarea-std) { font-size: 16px; }
+    .room-editor-tabs { padding: 0 16px; justify-content: space-between; gap: 8px; }
+    #editRoomModal .photo-gallery-grid { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; }
+    #editRoomModal .photo-card-actions { flex-wrap: wrap; }
+    #editRoomModal .btn-set-front { flex: 1; padding: 6px 3px; }
+    .amenities-page .amenities-create { width: 100%; }
+    .amenities-page .ao-toolbar-filters { grid-template-columns: minmax(0,1fr); }
+    .amenities-page :is(.ao-search, .ao-select) { font-size: 16px; }
+}

@@ -1,0 +1,13 @@
+# Clean addresses for guest pages only. Admin and API URLs are unaffected.
+RewriteEngine On
+
+# Redirect browser navigation, never POST bodies or other non-GET requests.
+# THE_REQUEST distinguishes an old public URL from our internal PHP rewrite.
+# Query strings are preserved, including booking IDs and payment return tokens.
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{THE_REQUEST} "\s/+((?:[^/?\s]+/)*user/)[^/?\s]+\.php(?:[?\s])"
+RewriteRule ^(book|dashboard|invoice|payment_success|profile|transactions)\.php$ /%1$1 [R=302,L]
+
+# Execute the same PHP page, with its existing login and ownership checks.
+# Keep this explicit allowlist: do not expose arbitrary files or API endpoints.
+RewriteRule ^(book|dashboard|invoice|payment_success|profile|transactions)$ $1.php [L]

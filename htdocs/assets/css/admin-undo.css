@@ -1,0 +1,10 @@
+.admin-refresh .admin-undo-stack { position:fixed;top:76px;right:20px;z-index:45000;width:min(420px,calc(100vw - 32px));display:grid;gap:10px;pointer-events:none; }
+.admin-refresh .admin-undo-toast { display:flex;align-items:center;gap:12px;padding:12px 14px;background:var(--admin-surface,#fff);color:var(--text-primary,#252b36);border:1px solid var(--admin-border,#ddd);border-radius:12px;box-shadow:0 8px 28px #0002;pointer-events:auto;font-size:14px;line-height:1.45; }
+.admin-refresh .admin-undo-toast>span { flex:1;min-width:0;overflow-wrap:anywhere; }
+.admin-refresh .admin-undo-toast button { flex-shrink:0;min-height:44px;min-width:44px;cursor:pointer;border-radius:8px;font:inherit; }
+.admin-refresh .admin-undo-action { border:1px solid var(--admin-accent,#7c3aed);background:transparent;color:var(--admin-accent,#7c3aed);font-weight:700!important;padding:8px 12px; }
+.admin-refresh .admin-undo-dismiss { border:0;background:transparent;color:inherit;font-size:22px!important;padding:4px; }
+.admin-refresh .admin-undo-toast button:focus-visible { outline:2px solid var(--admin-accent,#7c3aed);outline-offset:2px; }
+.admin-refresh .admin-undo-toast button:disabled { opacity:.65;cursor:wait; }
+@media(max-width:680px){.admin-refresh .admin-undo-stack{top:calc(68px + env(safe-area-inset-top));right:12px;width:calc(100vw - 24px)}}
+@media print{.admin-refresh .admin-undo-stack{display:none!important}}

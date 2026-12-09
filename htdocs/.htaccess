@@ -1,0 +1,9 @@
+# Homepage only: /index.php becomes / without changing user/admin routing.
+DirectoryIndex index.php
+RewriteEngine On
+
+# Keep submitted forms intact and preserve query strings/booking filters.
+# Capture the deployment folder so localhost subdirectory installs also work.
+RewriteCond %{REQUEST_METHOD} ^(GET|HEAD)$
+RewriteCond %{THE_REQUEST} "\s/+((?:[^/?\s]+/)*)index\.php(?:[?\s])"
+RewriteRule ^index\.php$ /%1 [R=302,L]

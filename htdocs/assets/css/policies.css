@@ -1,0 +1,63 @@
+/* Policy reading pages and the landing-page footer only. */
+.rp-scope { --rp-bg:#fff; --rp-subtle:#f6f6f7; --rp-text:#202124; --rp-muted:#626469; --rp-border:#e7e7e9; --rp-link:#5e3d78; font-family:Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; color:var(--rp-text); line-height:1.7; box-sizing:border-box; }
+[data-theme=dark] .rp-scope { --rp-bg:#181818; --rp-subtle:#242424; --rp-text:#ececec; --rp-muted:#b4b4b4; --rp-border:#383838; --rp-link:#d1b1eb; color-scheme:dark; }
+.rp-scope *, .rp-scope *::before, .rp-scope *::after { box-sizing:border-box; }
+.rp-scope a { color:var(--rp-link); text-underline-offset:4px; }
+.rp-scope :is(a,button,[tabindex]):focus-visible { outline:3px solid #a57bc7; outline-offset:4px; border-radius:4px; }
+.rp-page { margin:0; background:var(--rp-bg); font-size:15px; }
+.rp-page .rp-header { display:flex; align-items:center; justify-content:space-between; gap:20px; padding:16px clamp(20px,5vw,72px); background:var(--rp-bg); border-bottom:1px solid var(--rp-border); }
+.rp-brand { display:flex; align-items:center; gap:10px; min-height:44px; font-weight:700; letter-spacing:1px; text-decoration:none; color:var(--rp-text) !important; }
+.rp-brand img { border-radius:6px; }
+.rp-header nav { display:flex; align-items:center; gap:24px; }
+.rp-header nav a { min-height:44px; display:inline-flex; align-items:center; font-size:13px; text-decoration:none; color:var(--rp-muted); }
+.rp-header button { font:500 13px/1.4 Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; min-height:44px; padding:10px 14px; border:1px solid var(--rp-border); border-radius:24px; background:var(--rp-bg); color:var(--rp-text); cursor:pointer; }
+.rp-main { width:min(1080px,calc(100% - 48px)); margin:112px auto 104px; }
+.rp-page-heading { text-align:center; max-width:940px; margin:0 auto 72px; }
+.rp-page h1 { font:400 clamp(36px,4.8vw,60px)/1.08 Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; letter-spacing:-2.2px; margin:0 auto 24px; color:var(--rp-text); text-wrap:balance; }
+.rp-page-heading .rp-updated { font-size:12px; color:var(--rp-muted); margin:0; }
+.rp-document,.rp-policy-list { width:min(680px,100%); margin:0 auto; min-width:0; }
+.rp-document p,.rp-document li { font-size:15px; line-height:1.8; overflow-wrap:anywhere; }
+.rp-document p { margin:0 0 18px; }
+.rp-document .rp-document-intro { color:var(--rp-muted); margin-bottom:44px; }
+.rp-document section { margin-top:40px; scroll-margin-top:24px; }
+.rp-document h2 { font:600 18px/1.5 Inter,-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif; color:var(--rp-text); margin:0 0 16px; }
+.rp-document ul { padding-left:22px; margin:0; }
+.rp-document li + li { margin-top:12px; }
+.rp-contact { padding-top:32px; border-top:1px solid var(--rp-border); }
+.rp-contact a { display:block; width:fit-content; min-height:44px; padding:8px 0; overflow-wrap:anywhere; }
+.rp-table-scroll { max-width:100%; overflow:auto; border:1px solid var(--rp-border); border-radius:12px; }
+.rp-table-scroll table { width:100%; min-width:530px; border-collapse:collapse; font-size:13px; }
+.rp-table-scroll th { text-align:left; background:var(--rp-subtle); }
+.rp-table-scroll :is(th,td) { padding:12px 14px; border-bottom:1px solid var(--rp-border); vertical-align:top; }
+.rp-policy-list > p { color:var(--rp-muted); margin-bottom:32px; }
+.rp-policy-list > a { display:flex; align-items:center; justify-content:space-between; gap:20px; min-height:72px; padding:20px 0; border-bottom:1px solid var(--rp-border); font-size:18px; color:var(--rp-text); text-decoration:none; }
+.rp-policy-list > a:hover { color:var(--rp-link); }
+.rp-page .rp-page-footer { display:flex; align-items:center; flex-wrap:wrap; gap:16px 28px; width:100%; max-width:none; padding:32px clamp(24px,5vw,72px); border-top:1px solid var(--rp-border); background:var(--rp-bg); color:var(--rp-muted); text-align:left; margin:0; font-size:12px; }
+.rp-page-footer::before { content:none; }
+.rp-page-footer > a { display:inline-flex; align-items:center; min-height:44px; color:var(--rp-muted); text-decoration:none; }
+.rp-page-footer > a:first-child { font-weight:700; color:var(--rp-text); font-size:16px; letter-spacing:1px; }
+.rp-page-footer > a:last-child { margin-left:auto; gap:8px; }
+.rp-skip { position:fixed; top:-100px; left:12px; padding:12px; z-index:20; background:var(--rp-bg); }
+.rp-skip:focus { top:8px; }
+.guest-footer .rp-landing-footer { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px 32px; }
+.landing-page .guest-footer::before { content:none; }
+.rp-links { display:flex; align-items:center; flex-wrap:wrap; gap:4px 24px; background:transparent; }
+.guest-footer .rp-links { color:#60666c; }
+.rp-links a { display:inline-flex; align-items:center; min-height:44px; font-size:13px; color:inherit; text-decoration:none; }
+.rp-links a:hover { text-decoration:underline; }
+.rp-map-placeholder { display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; height:100%; padding:16px; background:var(--rp-subtle); text-align:center; font-size:13px; }
+.rp-map-placeholder p { margin:0; color:var(--rp-muted); max-width:360px; }
+.rp-map-placeholder button { font:600 14px/1.4 Inter,sans-serif; min-height:44px; padding:10px 18px; border:1px solid var(--rp-border); border-radius:12px; color:var(--rp-text); background:var(--rp-bg); cursor:pointer; }
+@media(max-width:760px) {
+ .rp-main { width:calc(100% - 40px); margin:64px auto; }
+ .rp-page-heading { margin-bottom:48px; }
+ .rp-page h1 { letter-spacing:-1.3px; }
+ .rp-page .rp-header { flex-wrap:wrap; gap:8px 16px; padding:12px 20px; }
+ .rp-header nav { gap:16px; }
+ .rp-document section { margin-top:32px; }
+ .rp-page .rp-page-footer { gap:8px 20px; padding:24px 20px; }
+ .rp-page-footer > span { width:100%; order:3; }
+ .rp-links { gap:4px 20px; }
+}
+@media(max-width:399px) { .rp-header nav { width:100%; justify-content:space-between; } }
+@media print { .rp-header,.rp-page-footer,.rp-skip { display:none !important; } .rp-main { margin:24px auto; width:100%; } .rp-page-heading { margin-bottom:32px; } .rp-page { --rp-bg:#fff; --rp-text:#000; --rp-muted:#444; --rp-border:#ddd; background:#fff; color:#000; } }

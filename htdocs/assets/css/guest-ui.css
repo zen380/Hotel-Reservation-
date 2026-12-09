@@ -1,0 +1,182 @@
+/* Shared guest controls. No admin selectors or room-card overrides. */
+.guest-page { --ui-accent: #593b78; --ui-soft: #f1ebf7; --ui-border: #e3dce9; --ui-ink: #292331; --ui-muted: #68616f; --ui-card: #fff; }
+[data-theme="dark"] .guest-page { --ui-accent: #d3b7f1; --ui-soft: #33263f; --ui-border: #44364f; --ui-ink: #f2edf7; --ui-muted: #bdb2c9; --ui-card: #211b2a; }
+.guest-header, .guest-header button, .guest-header input, .guest-header a,
+.guest-account-page .ps-shell, .guest-account-page .ps-shell :is(button,input,select,textarea,h1,h2,h3),
+.guest-account-page .ps-delete-dialog, .guest-account-page .ps-delete-dialog :is(button,input,h2),
+.guest-notification-panel, .guest-notification-panel button {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+}
+.guest-header .guest-tour-link {
+    min-height: 44px; padding: 10px 20px; border-radius: 999px;
+    color: #fff !important; background: #654086 !important; border: 1px solid #b99acd;
+    box-shadow: 0 2px 6px #160a2920; text-shadow: none; letter-spacing: 0;
+    font-size: 14px; font-weight: 600; transition: background-color 160ms ease;
+}
+.guest-header .guest-tour-link:hover, .guest-header .guest-tour-link:active { background: #79519b !important; transform: none; box-shadow: 0 2px 6px #160a2920; }
+.guest-header .guest-mobile-tour { display: none; }
+.guest-header .gmp-user-card { align-items: center; }
+.guest-header .gmp-user-info { min-width: 0; }
+.guest-header .gmp-user-email { overflow-wrap: anywhere; }
+.guest-header .gmp-badge-wrap:not(:has(.gmp-badge)) { display: none; }
+.guest-sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; clip-path: inset(50%); overflow: hidden; white-space: nowrap; }
+.guest-page.guest-notifications-open { overflow: hidden !important; }
+.guest-notification-backdrop { position: fixed; inset: 0; z-index: 10040; background: #21162c35; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+.guest-notification-backdrop[hidden] { display: none; }
+[data-theme="dark"] .guest-notification-backdrop { background: #05020b80; }
+.guest-page .guest-notification-panel {
+    position: fixed; left: auto; bottom: auto; width: min(390px, calc(100vw - 32px));
+    max-width: none; max-height: min(620px, calc(100dvh - 116px)); z-index: 10041;
+    background: var(--ui-card); color: var(--ui-ink); border: 1px solid var(--ui-border);
+    border-radius: 22px; box-shadow: 0 20px 60px #10071b38; transform: none;
+}
+.guest-notification-panel .notif-header, .guest-notification-panel .notif-footer,
+.guest-notification-panel .notif-row { background: var(--ui-card); color: var(--ui-ink); border-color: var(--ui-border); }
+.guest-notification-panel .notif-header, .guest-notification-panel .notif-footer { flex-shrink: 0; }
+.guest-notification-panel .notif-header { padding: 16px; }
+.guest-notification-panel .notif-header-title { color: var(--ui-ink); font: 600 16px/1.5 'Inter', sans-serif; }
+.guest-notification-panel .notif-body-list { min-height: 0; flex: 1; overflow-y: auto; overscroll-behavior: contain; }
+.guest-page .guest-notification-panel .notif-row .notif-row-title { color: var(--ui-ink); font-size: 14px; }
+.guest-notification-panel .notif-row-msg, .guest-notification-panel .notif-row-meta, .guest-notification-panel .notif-empty-state { color: var(--ui-muted); }
+.guest-notification-panel .notif-row:hover, .guest-notification-panel .notif-row.unread { background: var(--ui-soft); }
+.guest-notification-panel :is(.notif-mark-all-btn,.notif-footer-link,.guest-notification-close) { color: var(--ui-accent); font-size: 12px; font-weight: 600; min-height: 44px; }
+.guest-notification-panel .guest-notification-close { border: 1px solid var(--ui-border); border-radius: 12px; padding: 8px 14px; background: var(--ui-card); }
+.guest-notification-panel :focus-visible { outline: 2px solid var(--ui-accent); outline-offset: -3px; }
+.guest-account-page { --guest-paper: #f8f7fb; --card-bg: #fff; --text-primary: #292331; --text-muted: #68616f; --surface-muted: #f7f4fa; --border: #e3dce9; --accent: #593b78; }
+[data-theme="dark"] .guest-account-page { --guest-paper: #17131e; --card-bg: #211b2a; --text-primary: #f2edf7; --text-muted: #bdb2c9; --surface-muted: #2a2234; --border: #44364f; --accent: #d3b7f1; }
+.guest-account-page .ps-shell { padding-bottom: 150px; }
+.guest-account-page .ps-header h1 { font-size: 28px !important; font-weight: 600 !important; }
+.guest-account-page .ps-header p { font-size: 14px; }
+.guest-account-page .ps-card { border-radius: 22px; overflow: hidden; margin: 0 0 20px; box-shadow: none; }
+.guest-account-page .ps-card-title { font: 600 18px/1.5 'Inter', sans-serif !important; padding: 22px 24px; cursor: default; }
+.guest-account-page .ps-card-title::after { display: none; }
+.guest-account-page .ps-card-content { padding: 24px; }
+.guest-account-page .profile-enhanced .ps-card-content { display: block !important; }
+.guest-account-page .ps-profile-name { font: 600 20px/1.5 'Inter',sans-serif; }
+.guest-account-page .ps-label { font-size: 12px; font-weight: 600; text-transform: none; letter-spacing: 0; }
+.guest-account-page .ps-input { min-height: 48px; border-radius: 12px; background: var(--card-bg); font-size: 16px; }
+.guest-account-page .ps-input:focus { border-color: var(--accent); box-shadow: 0 0 0 3px var(--ui-soft); }
+.guest-account-page .ps-form-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; }
+.guest-account-page .ps-form-grid > div { min-width: 0; }
+.guest-account-page .ps-security-text { min-width: 0; }
+.guest-account-page .ps-security-title { font-size: 14px; font-weight: 600; }
+.guest-account-page .ps-security-desc { font-size: 12px; line-height: 1.7; }
+.guest-account-page .ps-security-option { gap: 16px; }
+.guest-account-page .ps-delete-account h3 { font-size: 16px; font-weight: 600; }
+.guest-account-page .ps-delete-account p { font-size: 14px; overflow-wrap: anywhere; }
+.guest-account-page .ps-shell :is(.ps-btn-save,.ps-btn-cancel,.ps-btn-outline),
+.guest-account-page .ps-delete-dialog :is(.ps-btn-save,.ps-btn-cancel,.ps-btn-outline) {
+    font: 600 14px/1.5 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI',sans-serif !important;
+    min-height: 46px; padding: 11px 18px; border-radius: 12px; text-shadow: none;
+    box-shadow: none; transform: none; white-space: normal;
+}
+.guest-account-page .ps-btn-save { background: #593b78 !important; color: #fff !important; }
+.guest-account-page .ps-btn-save:hover { background: #462c61 !important; }
+[data-theme="dark"] .guest-account-page .ps-btn-save { background: #d3b7f1 !important; color: #211b2a !important; }
+.guest-account-page .ps-btn-outline:disabled { color: var(--text-muted); border-color: var(--border); background: var(--surface-muted); opacity: .8; cursor: not-allowed; }
+.guest-account-page .ps-toggle input:disabled + .ps-toggle-slider { opacity: .45; cursor: not-allowed; }
+.guest-account-page .ps-btn-danger:not(:disabled) { color: #bc303c; border-color: #e7a7ae; }
+[data-theme="dark"] .guest-account-page .ps-btn-danger:not(:disabled) { color: #ffadb6; border-color: #99515e; }
+.guest-account-page .ps-section-nav { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; margin-bottom: 22px; }
+.guest-account-page .ps-section-nav button { min-height: 46px; padding: 12px 14px; background: var(--card-bg); border: 1px solid var(--border); border-radius: 12px; color: var(--text-muted); font: 500 14px/1.5 'Inter',sans-serif; text-align: left; cursor: pointer; }
+.guest-account-page .ps-section-nav button[aria-current="true"] { color: var(--accent); background: var(--ui-soft); border-color: var(--accent); font-weight: 600; }
+.guest-account-page .profile-enhanced .ps-grid-layout { display: block; min-width: 0; }
+.guest-account-page .profile-enhanced .ps-col-left, .guest-account-page .profile-enhanced .ps-col-right { display: contents; }
+.guest-account-page .ps-theme-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; border: 0; padding: 0; margin: 0; min-width: 0; }
+.guest-account-page .ps-appearance-help { color: var(--text-muted); font-size: 14px; margin: 0 0 22px; }
+.guest-account-page .ps-theme-card { display: grid; grid-template-columns: minmax(0,1fr) 20px; align-items: center; gap: 12px; padding: 14px; border: 1px solid var(--border); border-radius: 16px; background: var(--card-bg); cursor: pointer; text-align: left; min-width: 0; }
+.guest-account-page .ps-theme-card.active { border: 2px solid var(--accent); padding: 13px; background: var(--ui-soft); }
+.guest-account-page .ps-theme-card:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
+.guest-account-page .ps-theme-card input { width: 18px; height: 18px; accent-color: var(--accent); cursor: pointer; }
+.guest-account-page .ps-theme-preview { grid-column: 1/-1; height: 94px; margin: 0; display: block; border-radius: 10px; border: 1px solid #dbd7e2; background: #faf9fc; overflow: hidden; }
+.guest-account-page .ps-theme-preview-dark { background: #211b2a; border-color: #4c4058; }
+.guest-account-page .ps-theme-preview-system { background: linear-gradient(90deg,#faf9fc 50%,#211b2a 50%); }
+.ps-preview-bar { display: block; height: 17px; border-bottom: 1px solid #c6b9d333; background: #765494; }
+.ps-preview-layout { display: grid; grid-template-columns: 18px 1fr; gap: 8px; padding: 10px; height: 64px; }
+.ps-preview-layout > span:first-child { border-radius: 4px; background: #9673b84d; }
+.ps-preview-layout > span:last-child { display: grid; gap: 6px; }
+.ps-preview-layout i { display: block; border: 1px solid #9f90af55; border-radius: 5px; background: #9673b81c; }
+.guest-account-page .ps-theme-copy { min-width: 0; }
+.guest-account-page .ps-theme-copy strong { display: block; font-size: 14px; font-weight: 600; color: var(--text-primary); }
+.guest-account-page .ps-theme-copy small { display: block; font-size: 12px; line-height: 1.5; color: var(--text-muted); margin-top: 5px; }
+.guest-account-page .ps-auto-saved { font-size: 12px; color: var(--text-muted); margin: 18px 0 0; }
+.guest-account-page .ps-action-bar { position: fixed; top: auto; bottom: max(12px,env(safe-area-inset-bottom)); left: 50%; right: auto; transform: translateX(-50%); width: min(1160px,calc(100% - 32px)); padding: 14px 18px; border-radius: 18px; background: var(--card-bg); box-shadow: 0 8px 36px #1a0d2926; opacity: 1; visibility: visible; margin: 0; z-index: 30; transition: none; }
+.guest-account-page .ps-action-bar[hidden] { display: none !important; }
+.guest-account-page .ps-action-text strong { font-size: 13px; }
+.guest-account-page .ps-action-text span { font-size: 12px; }
+.guest-account-page .ps-delete-dialog { border-radius: 24px; font-size: 14px; }
+.guest-account-page .ps-delete-heading h2 { font-size: 22px; font-weight: 600; }
+.guest-account-page .ps-delete-dialog::backdrop { background: #170c2a66; backdrop-filter: blur(4px); -webkit-backdrop-filter: blur(4px); }
+.guest-account-page :focus-visible { outline: 2px solid var(--accent) !important; outline-offset: 3px; }
+/* Override the older tour's !important glass/gradient rules in guest pages only. */
+.guest-page .driver-popover.reserva-tour-theme {
+    width: 360px !important; max-width: calc(100vw - 32px) !important; min-width: 0 !important;
+    padding: 22px !important; border-radius: 24px !important; box-sizing: border-box;
+    background: var(--ui-card) !important; color: var(--ui-ink) !important;
+    border: 1px solid var(--ui-border) !important; box-shadow: 0 16px 55px #130a2438 !important;
+    backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+}
+.guest-page .driver-popover.reserva-tour-theme,
+.guest-page .driver-popover.reserva-tour-theme * {
+    font-family: 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif !important;
+    text-shadow: none !important;
+}
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-title {
+    font-family: 'Inter',-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif !important;
+    font-size: 17px !important; line-height: 1.5 !important; font-weight: 600 !important;
+    padding-right: 24px; color: var(--ui-ink) !important; background: none !important;
+    -webkit-text-fill-color: currentColor !important; background-clip: border-box !important;
+    -webkit-background-clip: border-box !important; margin-bottom: 10px !important;
+}
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-description {
+    color: var(--ui-ink) !important; font-size: 14px !important; line-height: 1.75 !important;
+}
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-close-btn {
+    width: 44px; height: 44px; top: 4px !important; right: 4px !important;
+    border-radius: 12px; font-size: 25px !important; color: var(--ui-muted) !important; transform: none !important;
+}
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-footer {
+    display: flex !important; flex-wrap: wrap; gap: 12px; border-color: var(--ui-border);
+    margin-top: 18px !important; padding-top: 16px !important;
+}
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-footer::before { display: none; }
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-progress-text {
+    flex-basis: 100%; font-size: 12px !important; color: var(--ui-muted) !important; order: 0;
+}
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-navigation-btns { margin-left: auto; gap: 8px !important; order: 2; }
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-footer button {
+    font-size: 14px !important; font-weight: 600 !important; min-height: 44px; padding: 10px 12px !important;
+    border-radius: 12px !important; background: transparent !important; border: 1px solid var(--ui-border) !important;
+    color: var(--ui-ink) !important; box-shadow: none !important; transform: none !important;
+    backdrop-filter: none !important; -webkit-backdrop-filter: none !important;
+}
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-footer .driver-popover-next-btn {
+    background: #654086 !important; color: #fff !important; border-color: #654086 !important;
+}
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-footer .driver-popover-next-btn:hover { background: #79519b !important; }
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-footer .guest-tour-skip { border-color: transparent !important; order: 1; }
+.guest-page .driver-popover.reserva-tour-theme .driver-popover-arrow { display: none; }
+.guest-page.guest-tour-traveling .driver-popover { opacity: 0 !important; pointer-events: none; }
+@media(min-width:992px) {
+    .guest-account-page .ps-section-nav { grid-template-columns: 1fr; margin: 0; }
+    .guest-account-page .ps-action-bar { left: calc(50% + 122px); width: min(916px,calc(100% - 308px)); }
+}
+@media(max-width:991px) { .guest-header .guest-mobile-tour { display: flex; } }
+@media(max-width:640px) {
+    .guest-page .guest-notification-panel { inset: auto 8px 8px !important; width: auto; max-height: min(80dvh,640px); border-radius: 24px; padding-bottom: env(safe-area-inset-bottom); }
+    .guest-account-page .ps-header h1 { font-size: 24px !important; }
+    .guest-account-page .ps-card-title { padding: 18px 20px; }
+    .guest-account-page .ps-card-content { padding: 20px; }
+    .guest-account-page .ps-form-grid { grid-template-columns: minmax(0,1fr); }
+    .guest-account-page .ps-theme-grid { grid-template-columns: minmax(0,1fr); }
+    .guest-account-page .ps-theme-card { grid-template-columns: 70px minmax(0,1fr) 20px; }
+    .guest-account-page .ps-theme-preview { grid-column: auto; height: 66px; }
+    .guest-account-page .ps-preview-layout { height: 45px; padding: 6px; gap: 5px; grid-template-columns: 12px 1fr; }
+    .guest-account-page .ps-action-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 12px; }
+    .guest-account-page .ps-action-text { grid-column: 1/-1; margin: 0; }
+    .guest-account-page .ps-action-text span { display: none; }
+    .guest-account-page .ps-action-bar button { min-height: 48px; width: 100%; }
+    .guest-account-page .ps-avatar-section { flex-wrap: wrap; }
+    .guest-account-page .ps-info-row { flex-wrap: wrap; gap: 6px; }
+}
+@media(prefers-reduced-motion:reduce) { .guest-header .guest-tour-link, .driver-popover.reserva-tour-theme { transition: none !important; animation: none !important; } }

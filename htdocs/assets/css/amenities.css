@@ -1,0 +1,29 @@
+.amenities-workspace{margin-left:260px;padding:32px;max-width:1600px;color:var(--text-primary,#172033)}
+.amenities-workspace h1{font-size:28px;margin:18px 0 8px}.amenities-workspace h2{font-size:20px;margin:0 0 12px}
+.amenities-workspace p{line-height:1.6;overflow-wrap:anywhere}.amenity-included,.amenity-notice{padding:12px 16px;background:var(--surface-secondary,#f5f3fa);border-radius:10px}
+.amenity-error{padding:14px;border:1px solid #b42318;border-radius:8px;color:#b42318}
+.amenity-columns{display:grid;grid-template-columns:1fr 1fr;gap:20px}.amenity-panel{background:var(--card-bg,var(--surface-card,#fff));border:1px solid var(--border,var(--border-color,#dce1ea));border-radius:12px;padding:24px;margin:20px 0;min-width:0}
+.amenity-form{display:flex;flex-wrap:wrap;gap:16px;align-items:end;margin:16px 0}.amenity-form label{display:flex;flex:1 1 210px;flex-direction:column;gap:8px;font-weight:600;min-width:0}
+.amenity-form input:not([type=hidden]),.amenity-form select,.amenity-form textarea{width:100%;min-height:44px;padding:10px;border:1px solid var(--border,var(--border-color,#ccd3df));border-radius:8px;font:inherit;background:var(--card-bg,var(--surface-card,#fff));color:inherit;box-sizing:border-box}
+.amenity-form p,.amenity-form [data-amenity-total]{flex-basis:100%;margin:0}.amenity-form textarea{min-height:78px}
+.amenities-workspace button{min-height:44px;padding:11px 16px;border:1px solid transparent;border-radius:8px;background:var(--primary,#7334ce);color:white;font:inherit;font-weight:600;cursor:pointer;overflow-wrap:anywhere}
+.amenities-workspace .amenity-secondary{background:transparent;color:inherit;border-color:var(--border-color,#ccd3df)}
+.amenity-request{padding:18px 0;border-top:1px solid var(--border-color,#dce1ea);display:flex;justify-content:space-between;gap:20px;align-items:center}.amenity-request>div{min-width:0}.amenity-actions{display:flex;gap:10px;flex-wrap:wrap;max-width:320px}.amenity-panel dl{display:grid;grid-template-columns:1fr auto;gap:12px}.amenity-panel dd{margin:0;font-weight:700}
+[data-amenity-quantity] input{min-height:44px;width:90px;font:inherit;font-size:16px;padding:8px;border:1px solid #ccd3df;border-radius:8px}#guidedPaidSummary{line-height:1.6;font-size:14px;margin:12px 0}.amenity-guest-row{padding:14px 0;border-bottom:1px solid var(--border-color,#dce1ea);line-height:1.6}.amenity-guest-row p{margin:4px 0}.amenity-guest-row button{min-height:44px;padding:8px 12px}
+@media(max-width:1199px){.amenities-workspace{margin-left:0;padding:80px 22px 30px}}@media(max-width:767px){.amenities-workspace{padding:78px 14px 24px}.amenity-columns{grid-template-columns:1fr;gap:0}.amenity-panel{padding:18px}.amenity-request{align-items:stretch;flex-direction:column}.amenity-actions{max-width:none}.amenity-actions button{flex:1}.amenity-form input:not([type=hidden]),.amenity-form select,.amenity-form textarea{font-size:16px}.amenity-panel dl{font-size:15px}.amenity-form{gap:12px}}
+@media(min-width:1200px){.sidebar-collapsed .amenities-workspace{margin-left:72px}}
+.amenities-workspace a{color:inherit;text-decoration:underline}.amenity-included,.amenity-notice{background:var(--surface-muted,#f5f3fa)}
+[data-theme=dark] .amenity-error{color:#ffb4ab;border-color:#ffb4ab}
+
+.amenity-header{margin-bottom:16px}.amenity-header p,.amenity-current p{margin:0}
+.amenity-setup{border-left:4px solid #c78a32}
+.amenity-picker .amenity-form{margin-bottom:8px}
+.amenity-picker [hidden]{display:none}
+.amenity-current{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.amenity-current h2{margin:4px 0}
+.amenity-context{display:block;font-size:14px;overflow-wrap:anywhere}
+.amenity-current strong{display:block;font-size:24px;overflow-wrap:anywhere}
+.amenity-quote{flex-basis:100%;border-radius:8px;background:var(--surface-muted,#f5f3fa);padding:12px 16px;line-height:1.6}
+.amenity-quote p{margin:0}.amenity-quote p+p:not(:empty){margin-top:4px;font-weight:700}
+.amenities-workspace button:disabled{cursor:not-allowed;opacity:.55}
+@media(max-width:767px){.amenity-picker .amenity-form label{flex-basis:100%}.amenity-picker .amenity-form button{width:100%}}

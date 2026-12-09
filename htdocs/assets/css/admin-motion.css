@@ -1,0 +1,11 @@
+/* Progressive enhancement: content is readable before scripts load or when they fail. */
+.admin-refresh [data-admin-count] { font-variant-numeric: tabular-nums; }
+.admin-count-visual { display: inline-block; white-space: pre; }
+.admin-motion-sr { position: absolute !important; width: 1px !important; height: 1px !important;
+    padding: 0 !important; margin: -1px !important; overflow: hidden !important;
+    clip-path: inset(50%) !important; white-space: nowrap !important; border: 0 !important; }
+@media (prefers-reduced-motion: reduce) {
+    .admin-refresh [data-admin-enter], .admin-refresh [data-admin-progress] {
+        animation: none !important; transition: none !important;
+    }
+}

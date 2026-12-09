@@ -1,0 +1,71 @@
+/* Guest booking only. Reuse the login/room-card gold with readable dark text. */
+body.booking-shell {
+    --bk-accent:#856321;
+    --bk-gold:#c8a951;
+    --bk-gold-soft:#f7f0df;
+    --bk-gold-gradient:linear-gradient(105deg,#c8a951,#dfca7d,#c8a951);
+    --bk-purple:var(--bk-accent);
+    --bk-purple-light:var(--bk-gold-soft);
+}
+[data-theme=dark] body.booking-shell {
+    --bk-accent:#dfca7d;
+    --bk-gold-soft:#403725;
+}
+/* Keep the original progress and booking-guide colors in both themes. */
+.booking-shell :is(.bk-progress,.btn-help,.help-panel) {
+    --bk-purple:#7c3aed;
+    --bk-purple-light:#ede9fe;
+}
+[data-theme=dark] .booking-shell :is(.bk-progress,.btn-help,.help-panel) {
+    --bk-purple:#a855f7;
+    --bk-purple-light:rgba(168,85,247,.1);
+}
+.booking-shell .bk-container {
+    box-sizing:border-box;
+    max-width:1360px;
+    grid-template-columns:minmax(0,1fr) 360px;
+    gap:32px;
+    padding-inline:32px;
+}
+.booking-shell .bk-form-panel,.booking-shell #bookingForm,.booking-shell .bk-step,.booking-shell .bc-shell { min-width:0; }
+.booking-shell .bk-dates-card { padding:24px; }
+.booking-shell .booking-calendar { --bc-paper:var(--bk-surface); --bc-ink:var(--bk-text); --bc-muted:var(--bk-text-muted); --bc-line:var(--bk-border); --bc-soft:var(--bk-gold-soft); }
+body.booking-shell button { font-family:var(--font-body,Inter,sans-serif); }
+.booking-shell :is(.btn-next,.btn-checkout-premium) {
+    min-height:48px;
+    border:1px solid #c8a951;
+    border-radius:14px;
+    background:var(--bk-gold-gradient);
+    background-size:200% auto;
+    color:#25211a;
+    font-size:15px;
+    font-weight:600;
+    line-height:1.4;
+    justify-content:center;
+    box-shadow:0 4px 12px rgba(139,105,32,.14);
+}
+.booking-shell :is(.btn-next,.btn-checkout-premium):not(:disabled):hover { background-position:right center; transform:translateY(-1px); box-shadow:0 6px 16px rgba(139,105,32,.2); }
+.booking-shell :is(.btn-next,.btn-checkout-premium):disabled,.booking-shell :is(.btn-next,.btn-checkout-premium):disabled:hover { transform:none; box-shadow:none; cursor:not-allowed; }
+.booking-shell :is(.btn-prev,.btn-next,.btn-checkout-premium):focus-visible { outline:3px solid var(--bk-accent); outline-offset:3px; }
+.booking-shell .addon-icon-box.general { background:var(--bk-gold-soft); color:var(--bk-accent); }
+.booking-shell .btn.btn-outline { border-color:var(--bk-accent); color:var(--bk-accent); }
+.booking-shell .btn.btn-outline:hover { background:var(--bk-gold-soft); }
+body.booking-shell .stay-controls { --st-surface:var(--bk-surface); --st-soft:var(--bk-gold-soft); --st-ink:var(--bk-text); --st-muted:var(--bk-text-muted); --st-line:var(--bk-border); --st-accent:var(--bk-accent); --st-selected:var(--bk-gold-soft); --st-gold:var(--bk-accent); }
+@media(max-width:1024px) {
+    .booking-shell .bk-container { grid-template-columns:minmax(0,1fr); padding-inline:24px; }
+}
+@media(max-width:600px) {
+    .booking-shell .bk-container { padding-inline:16px; }
+    .booking-shell .bk-dates-card { padding:16px; }
+    .booking-shell .bk-nav-btns { gap:12px; }
+    .booking-shell .btn-next { flex:1; min-width:0; padding:14px 16px; }
+    .booking-shell .btn-prev { padding:14px 18px; }
+}
+@media(max-width:400px) {
+    .booking-shell .bk-container { padding-inline:12px; }
+    .booking-shell .bk-dates-card { padding:12px; }
+}
+@media(prefers-reduced-motion:reduce) {
+    .booking-shell :is(.btn-next,.btn-checkout-premium,.btn-help) { transition:none; }
+    .booking-shell :is(.btn-next,.btn-checkout-premium,.btn-help):hover { transform:none; }
+}

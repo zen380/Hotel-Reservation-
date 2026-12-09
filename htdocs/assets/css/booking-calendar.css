@@ -1,0 +1,49 @@
+.bc-shell [hidden] { display:none !important; }
+.bc-native-dates { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:16px; }
+.bc-native-dates input { display:block; font-size:16px; margin-top:8px; }
+.booking-calendar { --bc-paper:#fffefb; --bc-ink:#25231f; --bc-muted:#676761; --bc-line:#e6dfd0; --bc-soft:#f7f0df; --bc-accent:#c8a951; --bc-day-size:48px; --bc-band-size:38px; --bc-row-size:60px; width:100%; min-width:0; margin:0; color:var(--bc-ink); font-family:Inter,sans-serif; }
+[data-theme=dark] .booking-calendar { --bc-paper:#242424; --bc-ink:#f1efeb; --bc-muted:#c2beb6; --bc-line:#494337; --bc-soft:#403725; }
+.booking-calendar [hidden] { display:none !important; }
+.bc-heading,.bc-month-nav { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.bc-heading h3 { margin:0; color:var(--bc-ink); font:600 18px/1.4 Inter,sans-serif; }
+.booking-calendar button { font-family:Inter,sans-serif; cursor:pointer; }
+.bc-heading button { min-height:44px; padding:8px 0; background:transparent; border:0; color:var(--bc-muted); font-size:12px; text-decoration:underline; text-underline-offset:3px; }
+.bc-month-nav { margin:12px 0 10px; }
+.bc-month-nav strong { font-size:15px; font-weight:600; }
+.bc-month-nav button { display:flex; align-items:center; justify-content:center; width:44px; height:44px; border:1px solid var(--bc-line); border-radius:50%; background:var(--bc-paper); color:var(--bc-ink); }
+.bc-month-nav svg { width:18px; height:18px; }
+.bc-month-nav button:disabled { opacity:.35; cursor:default; }
+.bc-weekdays,.bc-week { display:grid; grid-template-columns:repeat(7,minmax(0,1fr)); }
+.bc-weekdays span { padding:12px 0; text-align:center; font-size:12px; color:var(--bc-muted); }
+.bc-day { position:relative; isolation:isolate; min-width:0; height:var(--bc-row-size); min-height:44px; padding:0; border:0; border-radius:0; background:transparent; color:var(--bc-ink); font:500 14px/1.4 Inter,sans-serif; text-align:center; }
+/* Full-width cells remain touch targets. Their circular marker never stretches with the grid. */
+.bc-day::after { content:""; position:absolute; top:50%; left:50%; width:var(--bc-day-size); height:var(--bc-day-size); transform:translate(-50%,-50%); border-radius:50%; background:transparent; z-index:-1; transition:background-color .15s ease,box-shadow .15s ease; pointer-events:none; }
+.bc-day:not(:disabled):hover::after { background:var(--bc-soft); box-shadow:inset 0 0 0 1px var(--bc-line); }
+.bc-day.bc-outside { opacity:.45; }
+.bc-day:disabled { opacity:.28; cursor:default; }
+.bc-day[aria-current=date] { text-decoration:underline; text-underline-offset:4px; }
+.bc-day.bc-range,.bc-day.bc-range-start,.bc-day.bc-range-end { opacity:1; }
+/* One soft band meets the centres of the endpoint circles; week wraps have rounded ends. */
+.bc-day.bc-range::before,.bc-has-range .bc-day.bc-range-start::before,.bc-day.bc-range-end::before { content:""; position:absolute; top:50%; left:0; right:0; height:var(--bc-band-size); transform:translateY(-50%); background:var(--bc-soft); z-index:-2; pointer-events:none; }
+.bc-has-range .bc-day.bc-range-start::before { left:50%; }
+.bc-day.bc-range-end::before { right:50%; }
+.bc-week>.bc-day:first-child::before { border-radius:999px 0 0 999px; }
+.bc-week>.bc-day:last-child::before { border-radius:0 999px 999px 0; }
+.bc-day.bc-range-start,.bc-day.bc-range-end { color:#25211a; font-weight:600; }
+.bc-day.bc-range-start::after,.bc-day.bc-range-end::after,.bc-day.bc-range-start:not(:disabled):hover::after,.bc-day.bc-range-end:not(:disabled):hover::after { background:var(--bc-accent); box-shadow:none; }
+.bc-status { min-height:22px; margin:16px 0; color:var(--bc-muted); font-size:12px; text-align:center; }
+.bc-selection { display:grid; grid-template-columns:minmax(0,1fr) 28px minmax(0,1fr); gap:8px; align-items:center; border:1px solid var(--bc-line); border-radius:20px; background:var(--bc-paper); padding:12px; }
+.bc-date-summary { display:flex; flex-direction:column; align-items:flex-start; gap:3px; min-width:0; padding:8px; min-height:80px; border:0; border-radius:12px; background:transparent; color:var(--bc-ink); text-align:left; }
+.bc-date-summary[aria-pressed=true] { background:var(--bc-soft); }
+.bc-date-summary span { font-size:11px; color:var(--bc-muted); text-transform:uppercase; letter-spacing:.4px; }
+.bc-date-summary strong { font-size:19px; font-weight:600; }
+.bc-date-summary small { font-size:12px; color:var(--bc-muted); }
+.bc-date-arrow { width:24px; height:24px; color:var(--bc-accent); }
+.bc-nights { margin:12px 0 0; text-align:center; color:var(--bc-muted); font-size:12px; }
+.booking-calendar :is(button,input):focus-visible { outline:3px solid #9a782e; outline-offset:2px; z-index:1; }
+.booking-calendar .bc-day:focus-visible { outline:none; }
+.bc-day:focus-visible::after { outline:2px solid #9a782e; outline-offset:3px; }
+@media(min-width:1200px) { .booking-calendar { --bc-day-size:52px; --bc-band-size:42px; --bc-row-size:64px; } }
+@media(max-width:600px) { .booking-calendar { --bc-day-size:40px; --bc-band-size:32px; --bc-row-size:50px; } #step-1 .bk-dates-card { padding:16px; } .bc-selection { padding:8px; } .bc-date-summary { padding:8px 4px; } }
+@media(max-width:359px) { .booking-calendar { --bc-day-size:34px; --bc-band-size:28px; } }
+@media(prefers-reduced-motion:reduce) { .bc-day::after { transition:none; } }

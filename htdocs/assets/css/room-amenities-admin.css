@@ -1,0 +1,20 @@
+.room-amenity-editor [hidden] { display:none !important; }
+.room-amenity-editor .am-composer { margin:16px 0 8px; }
+.room-amenity-editor .am-input-label { display:block; font-size:13px; font-weight:600; color:var(--rm-text-primary); margin-bottom:8px; }
+.room-amenity-editor .am-composer-row { display:flex; flex-wrap:wrap; gap:8px; }
+.room-amenity-editor .am-name { flex:1 1 200px; min-width:0; min-height:44px; font-size:16px; }
+.room-amenity-editor :is(.am-save,.am-cancel) { min-height:44px; padding:10px 14px; border-radius:10px; font:600 13px/1.4 Inter,sans-serif; cursor:pointer; }
+.room-amenity-editor .am-save { background:var(--rm-purple,#70429c); color:#fff; border:1px solid transparent; }
+.room-amenity-editor .am-cancel { background:var(--rm-surface,#fff); color:var(--rm-text-primary); border:1px solid var(--rm-border); }
+.room-amenity-editor .am-message { min-height:20px; margin:4px 0 12px; color:var(--rm-text-secondary); font-size:12px; }
+.room-amenity-editor .am-option { display:inline-flex; align-items:center; max-width:100%; border:1px solid var(--rm-border); border-radius:999px; overflow:hidden; }
+.room-amenity-editor .amenity-chip-label { min-width:0; position:relative; }
+.room-amenity-editor .amenity-chip-label input { display:block; position:absolute; inset:0; opacity:0; width:100%; height:100%; margin:0; cursor:pointer; }
+.room-amenity-editor .amenity-chip-pill { min-height:44px; border:0; border-radius:0; display:flex; align-items:center; padding:10px 12px; overflow-wrap:anywhere; }
+.room-amenity-editor .am-rename { display:flex; align-items:center; justify-content:center; flex:none; min-height:44px; min-width:44px; width:44px; padding:10px; border:0; border-left:1px solid var(--rm-border); background:transparent; color:var(--rm-text-secondary); cursor:pointer; }
+.room-amenity-editor .am-rename svg { width:16px; height:16px; }
+.room-amenity-editor .am-rename:hover { color:var(--rm-purple); background:var(--rm-surface); }
+.room-amenity-editor :is(button,input):focus-visible { outline:2px solid var(--rm-purple); outline-offset:2px; }
+.room-amenity-editor .amenity-chip-label:has(input:focus-visible) { outline:2px solid var(--rm-purple); outline-offset:-3px; }
+.room-amenity-editor .am-count { margin-top:12px; }
+@media(max-width:540px) { .room-amenity-editor .am-name { flex-basis:100%; } }

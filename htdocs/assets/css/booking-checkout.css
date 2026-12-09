@@ -1,0 +1,31 @@
+/* Keep the existing booking style; expose the action outside the scrolling summary. */
+.booking-shell .summary-mobile-bar { display: none; }
+.booking-shell .checkout-message { margin: 8px 0 0; color: var(--bk-text-muted); font-size: 13px; line-height: 1.4; }
+.booking-shell button:disabled { cursor: wait; opacity: .65; }
+.booking-shell .bk-back, .booking-shell .btn-prev { color: var(--bk-text) !important; }
+[data-theme="dark"] .booking-shell .bk-back, [data-theme="dark"] .booking-shell .btn-prev { color: #f8fafc !important; }
+.booking-shell .drawer-header:focus-visible, .booking-shell .mobile-pay-button:focus-visible { outline: 2px solid var(--bk-gold, #92752c); outline-offset: 2px; border-radius: 12px; }
+@media (max-width: 1024px) {
+    .booking-shell { --booking-bar-height: 150px; padding-bottom: calc(var(--booking-bar-height) + 28px) !important; scroll-padding-bottom: calc(var(--booking-bar-height) + 20px); }
+    .booking-shell .bk-layout, .booking-shell .bk-form-panel { min-width: 0; }
+    .booking-shell .bk-container .summary-wrapper { display: flex; flex-direction: column; max-height: calc(100dvh - 16px); transform: translateX(-50%) translateY(calc(100% - var(--booking-bar-height))); }
+    .booking-shell .bk-container .summary-wrapper.expanded { transform: translateX(-50%) translateY(0); }
+    .booking-shell .summary-mobile-bar { display: block; flex: none; padding: 0 16px max(12px, env(safe-area-inset-bottom)); background: var(--bk-surface); border-radius: 24px 24px 0 0; }
+    .booking-shell .drawer-header { display: flex; width: 100%; border: 0; background: transparent; gap: 12px; text-align: left; font: inherit; padding: 24px 0 10px; min-height: 64px; color: var(--bk-text); }
+    .booking-shell .drawer-handle { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); margin: 0; }
+    .booking-shell .drawer-header-title { min-width: 0; font-size: 15px; }
+    .booking-shell .drawer-header-title small { display: block; margin-top: 3px; color: var(--bk-text-muted); font: 400 12px var(--font-body, sans-serif); }
+    .booking-shell .drawer-header-price { font-size: clamp(18px, 5vw, 26px); overflow-wrap: anywhere; max-width: 52%; text-align: right; }
+    .booking-shell .mobile-pay-button { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 48px; padding: 12px 16px; border: none; border-radius: 12px; font: 700 16px var(--font-body, sans-serif); color: #1a1a1a; background: var(--bk-gold-gradient, linear-gradient(105deg, #c8a951, #dfca7d, #c8a951)); cursor: pointer; }
+    .booking-shell .bk-container .summary-card { min-height: 0; max-height: none !important; flex: 1 1 auto; overflow-y: auto; margin-bottom: 0; padding: 12px 20px max(24px, env(safe-area-inset-bottom)); overscroll-behavior: contain; }
+    .booking-shell .summary-card #submitBtn { display: none !important; }
+    .booking-shell .summary-card .sum-total-val { max-width: 65%; overflow-wrap: anywhere; font-size: clamp(24px, 6vw, 38px) !important; }
+    .booking-shell .btn-help { bottom: calc(var(--booking-bar-height) + 16px); right: 16px; width: 48px; height: 48px; }
+    .booking-shell.booking-summary-open .btn-help { visibility: hidden; }
+    .booking-shell .bk-nav-btns { padding-bottom: 16px; }
+    .booking-shell input, .booking-shell select, .booking-shell textarea { scroll-margin-block: 120px; font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .booking-shell .bk-container .summary-wrapper { transition: none; } }
+
+.booking-shell .stay-mobile-copy { display: flex; flex-direction: column; }
+.booking-shell #summaryToggleHint { display: block; margin-top: 3px; font-size: 12px; color: var(--bk-text-muted); font-weight: 400; }
